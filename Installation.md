@@ -1,0 +1,3 @@
+The installation process of MovieSets is a little bit — but only very little tiny small bit — more complicated than the one of other plugin. First of all, download the JAR file from one of the [official download page](https://quartercode.com/dl/projects/details?projectId=UFI%20MovieSets). Then place the file in your Bukkit `plugins/` folder. If you have rented a Minecraft server on a remote machine and you can't access the filesystem directly, use FTP or SSH-Copy/SCP to upload the file.
+
+If you start the server for the first time with MovieSets, it will automatically download another plugin called [QuarterBukkit](https://quartercode.com/wiki/QuarterBukkit). This is necessary for MovieSets to run. After the download process is finished, you're ready to go!
