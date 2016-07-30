@@ -4,6 +4,8 @@ Getting started
 ===============
 
 * [Installation](wiki/Installation)
+* [Understanding World Generation](wiki/World Generation)
+* [Commands](wiki/Commands)
 
 License
 =======
