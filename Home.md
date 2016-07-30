@@ -3,8 +3,8 @@ MovieSets is a Bukkit plugin that generates and manages worlds that are sectione
 Getting started
 ===============
 
-* [Installation](wiki/Installation)
-* [Understanding World Generation](wiki/World Generation)
+* [Installation](Installation)
+* [Understanding World Generation](World Generation)
 * [Commands](Commands)
 
 License
